@@ -1,0 +1,11 @@
+# 가상환경
+venv/
+# Python 캐시
+__pycache__/
+*.pyc
+# SQLite DB
+db.sqlite3
+# 환경변수 파일
+.env
+# 수집된 정적 파일
+staticfiles/

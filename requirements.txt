@@ -1,0 +1,6 @@
+Django==5.2.6
+gunicorn==23.0.0
+whitenoise==6.11.0
+psycopg2-binary==2.9.10        # PostgreSQL 사용 시
+python-decouple==3.8          # .env 파일 읽기 (선택)
+dj-database-url==3.0.1        # DATABASE_URL 파싱 (선택)
